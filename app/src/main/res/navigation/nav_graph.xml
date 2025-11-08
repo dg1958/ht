@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_habits">
+
+    <fragment
+        android:id="@+id/navigation_habits"
+        android:name="com.habittracker.ui.habits.HabitsFragment"
+        android:label="@string/nav_habits" />
+
+    <fragment
+        android:id="@+id/navigation_logging"
+        android:name="com.habittracker.ui.logging.LoggingFragment"
+        android:label="@string/nav_log" />
+
+    <fragment
+        android:id="@+id/navigation_stats"
+        android:name="com.habittracker.ui.stats.StatsFragment"
+        android:label="@string/nav_stats" />
+
+    <fragment
+        android:id="@+id/navigation_reflection"
+        android:name="com.habittracker.ui.reflection.ReflectionFragment"
+        android:label="@string/nav_reflect" />
+
+</navigation>

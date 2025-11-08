@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Habit Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_habits">Habits</string>
+    <string name="nav_log">Log</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_reflect">Reflect</string>
+
+    <!-- Habits Screen -->
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_description">Description</string>
+    <string name="habit_category">Category</string>
+    <string name="habit_frequency">Frequency</string>
+    <string name="habit_points">Point Value</string>
+    <string name="habit_target_days">Target Days</string>
+    <string name="habit_color">Color</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+
+    <!-- Frequency Options -->
+    <string name="frequency_daily">Daily</string>
+    <string name="frequency_weekly">Weekly</string>
+    <string name="frequency_monthly">Monthly</string>
+
+    <!-- Categories -->
+    <string name="category_health">Health</string>
+    <string name="category_productivity">Productivity</string>
+    <string name="category_personal">Personal</string>
+    <string name="category_social">Social</string>
+    <string name="category_learning">Learning</string>
+    <string name="category_finance">Finance</string>
+
+    <!-- Logging Screen -->
+    <string name="log_habit">Log Habit</string>
+    <string name="select_habit">Select a habit to log</string>
+    <string name="add_notes">Add notes (optional)</string>
+    <string name="difficulty_label">How difficult was it?</string>
+    <string name="log_completion">Log Completion</string>
+    <string name="logged_today">Logged Today</string>
+    <string name="points_earned">Points Earned: %d</string>
+    <string name="current_streak">Streak: %d days</string>
+    <string name="best_streak">Best: %d days</string>
+
+    <!-- Stats Screen -->
+    <string name="total_points">Total Points</string>
+    <string name="current_level">Level %d</string>
+    <string name="weekly_view">Week</string>
+    <string name="monthly_view">Month</string>
+    <string name="all_time_view">All Time</string>
+    <string name="points_chart">Points Over Time</string>
+    <string name="habits_completed">Habits Completed: %d</string>
+    <string name="achievements">Achievements</string>
+
+    <!-- Reflection Screen -->
+    <string name="add_reflection">Add Reflection</string>
+    <string name="reflection_type">Type</string>
+    <string name="reflection_success">Success</string>
+    <string name="reflection_failure">Failure/Challenge</string>
+    <string name="reflection_text">What happened?</string>
+    <string name="what_worked">What worked well?</string>
+    <string name="what_didnt_work">What didn\'t work?</string>
+    <string name="lessons_learned">Lessons learned</string>
+    <string name="mood_label">How did you feel?</string>
+    <string name="submit_reflection">Submit Reflection</string>
+    <string name="my_reflections">My Reflections</string>
+
+    <!-- General -->
+    <string name="no_habits">No habits yet. Create your first habit!</string>
+    <string name="no_reflections">No reflections yet. Start reflecting on your journey!</string>
+    <string name="completed_today">✓ Completed Today</string>
+    <string name="not_completed">Not completed yet</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>Health</item>
+        <item>Productivity</item>
+        <item>Personal</item>
+        <item>Social</item>
+        <item>Learning</item>
+        <item>Finance</item>
+    </string-array>
+
+    <string-array name="frequencies">
+        <item>daily</item>
+        <item>weekly</item>
+        <item>monthly</item>
+    </string-array>
+</resources>
